@@ -1,0 +1,1522 @@
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+1
+Please Enter the Username
+user
+Please Enter the Password
+password
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+1
+Please enter the Username
+Sam Smith
+Please enter the Phone no
+1234657890
+Please enter the Email
+smith@gmail.com
+Please enter the password
+pass7
+Please enter 1 for Basic Memberhip
+(Max Borrowings: 2, Due Date after 7 days of borrowing)
+Please enter 2 for Student Membership
+(Max Borrowings: 3, Due date after 10 days of borrowing
+Please enter 3 for Premium Membership
+(Max Borrowings: 5, Due date after 15 days of borrowing
+2
+Member created successfully with Member id 11
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+2
+7 members records found
+----------------
+Member Id : 1
+Name : John Doe
+Phone : 1112223333
+Email :john.doe@example.com
+Status : True
+Membership Type : Basic
+----------------
+----------------
+Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+----------------
+----------------
+Member Id : 3
+Name : Sam Brown
+Phone : 7778889999
+Email :sam.brown@example.com
+Status : True
+Membership Type : Premium
+----------------
+----------------
+Member Id : 4
+Name : Michael Scott
+Phone : 1231231234
+Email :mscott@example.com
+Status : True
+Membership Type : Basic
+----------------
+----------------
+Member Id : 5
+Name : Pam Beesly
+Phone : 3213214321
+Email :pbeesly@example.com
+Status : True
+Membership Type : Student
+----------------
+----------------
+Member Id : 8
+Name : Sushan Rai
+Phone : 9876542310
+Email :sushan@gmail.com
+Status : True
+Membership Type : Basic
+----------------
+----------------
+Member Id : 11
+Name : Sam Smith
+Phone : 1234657890
+Email :smith@gmail.com
+Status : True
+Membership Type : Student
+----------------
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+3
+1. Search by Phone
+2. Search by Email
+1
+Please enter the Phone number
+1234657890
+Member Id : 11
+Name : Sam Smith
+Phone : 1234657890
+Email :smith@gmail.com
+Status : True
+Membership Type : Student
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+3
+1. Search by Phone
+2. Search by Email
+2
+Please enter the Email Id
+smith@gmail.com
+Member Id : 11
+Name : Sam Smith
+Phone : 1234657890
+Email :smith@gmail.com
+Status : True
+Membership Type : Student
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+3
+1. Search by Phone
+2. Search by Email
+2
+Please enter the Email Id
+qfhufrhfu
+No record found for this email
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+4
+Enter Member ID:
+11
+Current Status: Active
+Enter 1 to set Active, 2 to set Inactive:
+2
+Member 11 status updated to Inactive
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+2
+7 members records found
+----------------
+Member Id : 1
+Name : John Doe
+Phone : 1112223333
+Email :john.doe@example.com
+Status : True
+Membership Type : Basic
+----------------
+----------------
+Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+----------------
+----------------
+Member Id : 3
+Name : Sam Brown
+Phone : 7778889999
+Email :sam.brown@example.com
+Status : True
+Membership Type : Premium
+----------------
+----------------
+Member Id : 4
+Name : Michael Scott
+Phone : 1231231234
+Email :mscott@example.com
+Status : True
+Membership Type : Basic
+----------------
+----------------
+Member Id : 5
+Name : Pam Beesly
+Phone : 3213214321
+Email :pbeesly@example.com
+Status : True
+Membership Type : Student
+----------------
+----------------
+Member Id : 8
+Name : Sushan Rai
+Phone : 9876542310
+Email :sushan@gmail.com
+Status : True
+Membership Type : Basic
+----------------
+----------------
+Member Id : 11
+Name : Sam Smith
+Phone : 1234657890
+Email :smith@gmail.com
+Status : False
+Membership Type : Student
+----------------
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+4
+Enter Member ID:
+11
+Current Status: Inactive
+Enter 1 to set Active, 2 to set Inactive:
+1
+Member 11 status updated to Active
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+6
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+1
+1. Create Member
+2. View All Members
+3. Search Member
+4. Deactivate Member
+5. Delete Member
+5
+Enter Member ID:
+11
+Member with 11 Id deleted
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+1
+Please Enter the Title of the Book
+Harry Potter 2
+Please Enter the Author's Name
+JK Rowling
+Please Enter the ISBN
+9781408855669
+Please Select the Category
+Please Enter 1 for Science Fiction
+Please Enter 2 for History
+Please Enter 3 for Biography
+Please Enter 4 for Fantasy
+Please Enter 5 for Mystery
+4
+Book created successfully with BookId 11
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+2
+Book ID: 1 | Title: Dune | Author: Frank Herbert | Category: Science Fiction
+Book ID: 2 | Title: Guns, Germs, and Steel | Author: Jared Diamond | Category: History
+Book ID: 3 | Title: Steve Jobs | Author: Walter Isaacson | Category: Biography
+Book ID: 4 | Title: The Hobbit | Author: J.R.R. Tolkien | Category: Fantasy
+Book ID: 5 | Title: The Hound of the Baskervilles | Author: Arthur Conan Doyle | Category: Mystery
+Book ID: 6 | Title: A Song of Ice and Fire | Author: George RR Martin | Category: Fantasy
+Book ID: 10 | Title: Harry Potter 1 | Author: JK Rowling | Category: Fantasy
+Book ID: 11 | Title: Harry Potter 2 | Author: JK Rowling | Category: Fantasy
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+3
+Book ID 1 : Dune
+Book ID 2 : Guns, Germs, and Steel
+Book ID 3 : Steve Jobs
+Book ID 4 : The Hobbit
+Book ID 5 : The Hound of the Baskervilles
+Book ID 6 : A Song of Ice and Fire
+Book ID 10 : Harry Potter 1
+Book ID 11 : Harry Potter 2
+Enter Book ID to add a copy:
+11
+Please enter the number of copies you want of the Bookid 11
+10
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+Book copy added successfully.
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+4
+Enter Book Copy ID to update:
+1
+Current Status: Available
+Select new status: 1. Available, 2. Damaged, 4. Unavailable
+2
+Status updated successfully.
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+4
+Enter Book Copy ID to update:
+1
+Current Status: Damaged
+Select new status: 1. Available, 2. Damaged, 4. Unavailable
+1
+Status updated successfully.
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+5
+Search by: 1. Title  2. Author  3. Category Name
+1
+Enter search query:
+Harry Potter 1
+--- Search Results (1) ---
+ID: 10 | Title: Harry Potter 1 | Author: JK Rowling | Category: Fantasy
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+5
+Search by: 1. Title  2. Author  3. Category Name
+2
+Enter search query:
+JK Rowling
+--- Search Results (2) ---
+ID: 10 | Title: Harry Potter 1 | Author: JK Rowling | Category: Fantasy
+ID: 11 | Title: Harry Potter 2 | Author: JK Rowling | Category: Fantasy
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+5
+Search by: 1. Title  2. Author  3. Category Name
+3
+Enter search query:
+Fantasy
+--- Search Results (4) ---
+ID: 4 | Title: The Hobbit | Author: J.R.R. Tolkien | Category: Fantasy
+ID: 6 | Title: A Song of Ice and Fire | Author: George RR Martin | Category: Fantasy
+ID: 10 | Title: Harry Potter 1 | Author: JK Rowling | Category: Fantasy
+ID: 11 | Title: Harry Potter 2 | Author: JK Rowling | Category: Fantasy
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+4
+Enter Book Copy ID to update:
+qwr
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+5
+Search by: 1. Title  2. Author  3. Category Name
+3
+Enter search query:
+qwr
+--- Search Results (0) ---
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+2
+1. Add Book
+2. View Books
+3. Add Book Copy
+4. Update Book Copy Status
+5. Search Books
+6. View All Available Books
+6
+-------------------
+Book id : 1
+Title Dune
+Author : Frank Herbert
+ISBN : 9780441172719
+Category : Science Fiction
+Stock : 2
+-------------------
+-------------------
+Book id : 3
+Title Steve Jobs
+Author : Walter Isaacson
+ISBN : 9781451648539
+Category : Biography
+Stock : 2
+-------------------
+-------------------
+Book id : 4
+Title The Hobbit
+Author : J.R.R. Tolkien
+ISBN : 9780547928227
+Category : Fantasy
+Stock : 1
+-------------------
+-------------------
+Book id : 6
+Title A Song of Ice and Fire
+Author : George RR Martin
+ISBN : 9780553808049
+Category : Fantasy
+Stock : 17
+-------------------
+-------------------
+Book id : 10
+Title Harry Potter 1
+Author : JK Rowling
+ISBN : 9780545790352
+Category : Fantasy
+Stock : 3
+-------------------
+-------------------
+Book id : 11
+Title Harry Potter 2
+Author : JK Rowling
+ISBN : 9781408855669
+Category : Fantasy
+Stock : 10
+-------------------
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+3
+1. View All Pending Fines of Members
+2. View fine History of all Members
+1
+
+--- Members with Pending Fines ---
+No members have pending fines.
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+3
+1. View All Pending Fines of Members
+2. View fine History of all Members
+2
+---------6 records found-----------
+---------------
+[FinePayment] ID: 1 | Borrowing ID: 8 | Amount Paid: ? 600.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 8 | Member ID: 1 | Copy ID: 1 | Borrowed: 2026-03-05 | Due: 2026-03-19 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 1
+Name : John Doe
+Phone : 1112223333
+Email :john.doe@example.com
+Status : True
+Membership Type : Basic
+---------------
+---------------
+[FinePayment] ID: 2 | Borrowing ID: 10 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 10 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 3 | Borrowing ID: 12 | Amount Paid: ? 51.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 12 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 4 | Borrowing ID: 13 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 13 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 5 | Borrowing ID: 14 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 14 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 6 | Borrowing ID: 15 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 15 | Member ID: 2 | Copy ID: 3 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+1
+
+--- Currently Borrowed Books ---
+Book: Harry Potter 1 (Copy ID: 40) | Member: Jane Smith | Due: 28-05-2026
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+2
+
+--- Overdue Books ---
+No overdue books.
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+4
+
+--- Most Borrowed Books ---
+Book: The Hobbit | Borrowed 8 times
+Book: A Song of Ice and Fire | Borrowed 2 times
+Book: Dune | Borrowed 2 times
+Book: Harry Potter 1 | Borrowed 2 times
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+5
+Please enter 1 for Science Fiction
+Please enter 2 for History
+Please enter 3 for Biography
+Please enter 4 for Fantasy
+Please enter 5 for Mystery
+1
+
+--- Available Books in Category ID 1 ---
+Book ID: 1 | Title: Dune | Author: Frank Herbert | ISBN: 9780441172719
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+5
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+2
+Please Enter your name
+Jane Smith
+Please Enter your password
+pass2
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+1
+-------------------
+Book id : 1
+Title Dune
+Author : Frank Herbert
+ISBN : 9780441172719
+Category : Science Fiction
+Stock : 2
+-------------------
+-------------------
+Book id : 3
+Title Steve Jobs
+Author : Walter Isaacson
+ISBN : 9781451648539
+Category : Biography
+Stock : 2
+-------------------
+-------------------
+Book id : 4
+Title The Hobbit
+Author : J.R.R. Tolkien
+ISBN : 9780547928227
+Category : Fantasy
+Stock : 1
+-------------------
+-------------------
+Book id : 6
+Title A Song of Ice and Fire
+Author : George RR Martin
+ISBN : 9780553808049
+Category : Fantasy
+Stock : 17
+-------------------
+-------------------
+Book id : 10
+Title Harry Potter 1
+Author : JK Rowling
+ISBN : 9780545790352
+Category : Fantasy
+Stock : 3
+-------------------
+-------------------
+Book id : 11
+Title Harry Potter 2
+Author : JK Rowling
+ISBN : 9781408855669
+Category : Fantasy
+Stock : 10
+-------------------
+Enter Book Copy ID to borrow:
+10
+Borrowing failed: The book is already borrowed by the member
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+1
+-------------------
+Book id : 1
+Title Dune
+Author : Frank Herbert
+ISBN : 9780441172719
+Category : Science Fiction
+Stock : 2
+-------------------
+-------------------
+Book id : 3
+Title Steve Jobs
+Author : Walter Isaacson
+ISBN : 9781451648539
+Category : Biography
+Stock : 2
+-------------------
+-------------------
+Book id : 4
+Title The Hobbit
+Author : J.R.R. Tolkien
+ISBN : 9780547928227
+Category : Fantasy
+Stock : 1
+-------------------
+-------------------
+Book id : 6
+Title A Song of Ice and Fire
+Author : George RR Martin
+ISBN : 9780553808049
+Category : Fantasy
+Stock : 17
+-------------------
+-------------------
+Book id : 10
+Title Harry Potter 1
+Author : JK Rowling
+ISBN : 9780545790352
+Category : Fantasy
+Stock : 3
+-------------------
+-------------------
+Book id : 11
+Title Harry Potter 2
+Author : JK Rowling
+ISBN : 9781408855669
+Category : Fantasy
+Stock : 10
+-------------------
+Enter Book Copy ID to borrow:
+11
+Book successfully borrowed. Due Date: 28-05-2026
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+2
+--- Active Borrowings ---
+Borrowing ID: 11 | Book: Harry Potter 1 | Borrowed: 18-05-2026 | Due: 28-05-2026
+Borrowing ID: 16 | Book: Dune | Borrowed: 28-04-2026 | Due: 13-05-2026
+Borrowing ID: 17 | Book: Harry Potter 2 | Borrowed: 18-05-2026 | Due: 28-05-2026
+Enter Borrowing ID to return:
+16
+Book returned late. Delay: 5 days. Fine calculated: 50
+Select returned book copy status:
+1. Available
+2. Damaged
+4. Unavailable
+1
+Return processed successfully.
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 2: 50.00
+--- Unpaid Fines Details ---
+Borrowing ID: 16 | Book: Dune | Fine Amount: 50.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+0
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+4
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+1
+Please Enter the Username
+user
+Please Enter the Password
+password
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+3
+1. View All Pending Fines of Members
+2. View fine History of all Members
+1
+
+--- Members with Pending Fines ---
+Member: Jane Smith | Total Pending Fine: 50.00
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+3
+1. View All Pending Fines of Members
+2. View fine History of all Members
+2
+---------7 records found-----------
+---------------
+[FinePayment] ID: 1 | Borrowing ID: 8 | Amount Paid: ? 600.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 8 | Member ID: 1 | Copy ID: 1 | Borrowed: 2026-03-05 | Due: 2026-03-19 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 1
+Name : John Doe
+Phone : 1112223333
+Email :john.doe@example.com
+Status : True
+Membership Type : Basic
+---------------
+---------------
+[FinePayment] ID: 2 | Borrowing ID: 10 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 10 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 3 | Borrowing ID: 12 | Amount Paid: ? 51.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 12 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 4 | Borrowing ID: 13 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 13 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 5 | Borrowing ID: 14 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 14 | Member ID: 2 | Copy ID: 1 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 6 | Borrowing ID: 15 | Amount Paid: ? 50.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 15 | Member ID: 2 | Copy ID: 3 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Paid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+---------------
+[FinePayment] ID: 7 | Borrowing ID: 16 | Amount Paid: ? 0.00 | Date: 2026-05-18
+Borrowing details : [Borrowing] ID: 16 | Member ID: 2 | Copy ID: 3 | Borrowed: 2026-04-28 | Due: 2026-05-13 | Returned: 2026-05-18 | Fine: (Unpaid)
+Member : Member Id : 2
+Name : Jane Smith
+Phone : 4445556666
+Email :jane.smith@example.com
+Status : True
+Membership Type : Student
+---------------
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+2
+
+--- Overdue Books ---
+No overdue books.
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+3
+1. View All Pending Fines of Members
+2. View fine History of all Members
+1
+
+--- Members with Pending Fines ---
+Member: Jane Smith | Total Pending Fine: 50.00
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+4
+
+--- Most Borrowed Books ---
+Book: The Hobbit | Borrowed 8 times
+Book: Dune | Borrowed 3 times
+Book: A Song of Ice and Fire | Borrowed 2 times
+Book: Harry Potter 1 | Borrowed 2 times
+Book: Harry Potter 2 | Borrowed 1 times
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+5
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+1
+Please Enter the Username
+user
+Please Enter the Password
+password
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+4
+1. Books currently borrowed
+2. Overdue books
+3. Members with pending fines
+4. Most borrowed books
+5. Available books by category
+6. Member borrowing history
+2
+
+--- Overdue Books ---
+Book: Dune (Copy ID: 3) | Member: Jane Smith | Due: 13-05-2026
+
+--------------------------
+Welcome to the Admin Panel
+Enter 1 for Member Management
+Enter 2 for Book Management
+Enter 3 for Fine Management
+Enter 4 for Reports
+Enter 5 to return
+--------------------------
+5
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+2
+Please Enter your name
+Jane Smith
+Please Enter your password
+pass2
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+2
+--- Active Borrowings ---
+Borrowing ID: 11 | Book: Harry Potter 1 | Borrowed: 18-05-2026 | Due: 28-05-2026
+Borrowing ID: 17 | Book: Harry Potter 2 | Borrowed: 18-05-2026 | Due: 28-05-2026
+Borrowing ID: 18 | Book: Dune | Borrowed: 28-04-2026 | Due: 13-05-2026
+Enter Borrowing ID to return:
+18
+Book returned late. Delay: 5 days. Fine calculated: 50
+Select returned book copy status:
+1. Available
+2. Damaged
+4. Unavailable
+1
+Return processed successfully.
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 2: 100.00
+--- Unpaid Fines Details ---
+Borrowing ID: 18 | Book: Dune | Fine Amount: 50.00
+Borrowing ID: 16 | Book: Dune | Fine Amount: 50.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+16
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 2: 100.00
+--- Unpaid Fines Details ---
+Borrowing ID: 18 | Book: Dune | Fine Amount: 50.00
+Borrowing ID: 16 | Book: Dune | Fine Amount: 50.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+1
+Enter Borrowing ID:
+16
+Enter amount to pay:
+50
+Fine of 50 paid successfully for borrowing ID 16. Change: 0
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 2: 50.00
+--- Unpaid Fines Details ---
+Borrowing ID: 18 | Book: Dune | Fine Amount: 50.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+1
+Enter Borrowing ID:
+18
+Enter amount to pay:
+50
+Fine of 50 paid successfully for borrowing ID 18. Change: 0
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+4
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+2
+Please Enter your name
+John Doe
+Please Enter your password
+pass
+Invalid username or password: Member does not have access to perform this action.
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+2
+Please Enter your name
+John Doe
+Please Enter your password
+pass1
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+2
+--- Active Borrowings ---
+Borrowing ID: 19 | Book: The Hobbit | Borrowed: 05-03-2026 | Due: 19-03-2026
+Enter Borrowing ID to return:
+19
+Book returned late. Delay: 60 days. Fine calculated: 600
+Select returned book copy status:
+1. Available
+2. Damaged
+4. Unavailable
+1
+Return processed successfully.
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+1
+-------------------
+Book id : 1
+Title Dune
+Author : Frank Herbert
+ISBN : 9780441172719
+Category : Science Fiction
+Stock : 2
+-------------------
+-------------------
+Book id : 3
+Title Steve Jobs
+Author : Walter Isaacson
+ISBN : 9781451648539
+Category : Biography
+Stock : 2
+-------------------
+-------------------
+Book id : 4
+Title The Hobbit
+Author : J.R.R. Tolkien
+ISBN : 9780547928227
+Category : Fantasy
+Stock : 1
+-------------------
+-------------------
+Book id : 6
+Title A Song of Ice and Fire
+Author : George RR Martin
+ISBN : 9780553808049
+Category : Fantasy
+Stock : 17
+-------------------
+-------------------
+Book id : 10
+Title Harry Potter 1
+Author : JK Rowling
+ISBN : 9780545790352
+Category : Fantasy
+Stock : 3
+-------------------
+-------------------
+Book id : 11
+Title Harry Potter 2
+Author : JK Rowling
+ISBN : 9781408855669
+Category : Fantasy
+Stock : 9
+-------------------
+Enter Book Copy ID to borrow:
+11
+Borrowing failed: Fine Limit is exceeded please pay the fine to continue operations
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 1: 600.00
+--- Unpaid Fines Details ---
+Borrowing ID: 19 | Book: The Hobbit | Fine Amount: 600.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+19
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 1: 600.00
+--- Unpaid Fines Details ---
+Borrowing ID: 19 | Book: The Hobbit | Fine Amount: 600.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+1
+Enter Borrowing ID:
+19
+Enter amount to pay:
+599
+Amount is insufficient. Required: 600
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+3
+Total Pending Fine for Member ID 1: 600.00
+--- Unpaid Fines Details ---
+Borrowing ID: 19 | Book: The Hobbit | Fine Amount: 600.00
+Do you want to pay fine? (1 for Yes, 0 for No)
+1
+Enter Borrowing ID:
+19
+Enter amount to pay:
+601
+Fine of 601 paid successfully for borrowing ID 19. Change: 1
+
+--------------------------
+Welcome to the User Panel
+Enter 1 to Borrow a book
+Enter 2 to return a book
+Enter 3 for Fine Management (Pay fine and view pending fine)
+Enter 4 to return
+--------------------------
+4
+
+----------------------------------------
+Welcome to the Library Management System
+Enter 1 for Admin Access
+Enter 2 for Member Access
+Enter 3 to exit
+3
+
+E:\LibraryProject\LibraryManagement\Presentation\bin\Debug\net8.0\Presentation.exe (process 29940) exited with code 0 (0x0).
+To automatically close the console when debugging stops, enable Tools->Options->Debugging->Automatically close the console when debugging stops.
+Press any key to close this window . . .
